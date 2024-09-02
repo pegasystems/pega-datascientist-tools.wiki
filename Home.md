@@ -28,16 +28,16 @@ Pega Data Scientist Tools is intended to be used with **Python 3.8 and up**.
 ## Installation
 
 ```python
-pip install pdstools
+pip install pdstools or pip3 install pdstools 
 ```
 The tested library is uploaded to [pypi](https://pypi.org/project/pdstools/) on every release version. 
 Note: If you run this within a Jupyter notebook cell, be sure to add an exclamation mark in front of the command.
 
 To install the optional app dependencies type
 
-`pip install --upgrade pdstools[app]`
+`pip install --upgrade pdstools[app]` or `pip3 install --upgrade pdstools[app]`
 
-For zsh on Mac use quotes: `pip install --upgrade pdstools'[app]'`
+For zsh on Mac use quotes: `pip install --upgrade pdstools'[app]'` or `pip3 install --upgrade pdstools'[app]'`
 
 
 ### Development branch
