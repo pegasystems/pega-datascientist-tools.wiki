@@ -7,9 +7,9 @@ The tooling consists of scripts, applications and libraries and is Open Source, 
 Functionality includes
 
 * A standardized [ADM Health Check](ADM-Health-Check) to get insights into the models and predictors. This Health Check can be done from a data science environment but can also, conveniently, be done from a stand-alone application. This application can generate stand-alone HTML ADM overview reports, as well as detailed reports for individual ADM models.
-* [Examples/starter scripts](https://pegasystems.github.io/pega-datascientist-tools/Python/articles/Example_ADM_Analysis.html) run your own, custom, ADM datamart analysis.
-* Example of a [Value Finder analysis](https://pegasystems.github.io/pega-datascientist-tools/Python/articles/vf_analysis.html) that supplements the built-in product features.
-* Example analysis of the [Historical Dataset](https://github.com/pegasystems/pega-datascientist-tools/blob/master/examples/ih/Example_IH_Analysis.ipynb) that can be exported from ADM models in production.
+* [Examples/starter scripts](https://pegasystems.github.io/pega-datascientist-tools/articles/Example_ADM_Analysis.html) run your own, custom, ADM datamart analysis.
+* Example of a [Value Finder analysis](https://pegasystems.github.io/pega-datascientist-tools/articles/vf_analysis.html) that supplements the built-in product features.
+* Example analysis of [Interaction History](https://pegasystems.github.io/pega-datascientist-tools/articles/Example_IH_Analysis.html).
 * [Explanatory articles](https://pegasystems.github.io/pega-datascientist-tools/index.html) on ADM, Thompson Sampling etc with working examples
 * For the more technical, data science oriented users there are methods and classes in [Python](https://pegasystems.github.io/pega-datascientist-tools/Python/autoapi/index.html) to work with Pega data, visualize it and more. 
 * A collection of [sample plots/graphs](Graph-Gallery) for analysis of CDH, more as inspiration.
