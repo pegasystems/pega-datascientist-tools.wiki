@@ -18,7 +18,7 @@ How successful are the offers? How does that vary across channels, and how well 
 
 How do the accept rates look like in different channels? And how do they change over time? What are the effects in accept rates after a change to the application has been made? How does the propensity distribution look like?
 
-[Code](https://github.com/pegasystems/pega-datascientist-tools/blob/master/examples/hds/Example_Historical_Dataset_Analysis.ipynb)
+[Code](https://github.com/pegasystems/pega-datascientist-tools/blob/master/examples/ih/Conversion_Reporting.ipynb)
 
 | Hierarchical breakdown of response counts | Weekly accept rates with outliers | Delta in accept rates |
 | :---: | :---: | :---: |
