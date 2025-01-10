@@ -18,7 +18,7 @@ Whilst the examples are CDH oriented, the code will generalize to analyzing othe
 
 # Documentation and API reference
 
-The [documentation](https://pegasystems.github.io/pega-datascientist-tools/) contains the [API reference](https://pegasystems.github.io/pega-datascientist-tools/index.html) as well as the examples and tutorials. 
+The [documentation](https://pegasystems.github.io/pega-datascientist-tools/) contains the [API reference](https://pegasystems.github.io/pega-datascientist-tools/autoapi/index.html) as well as the examples and tutorials. 
 
 # Getting Started with the Python tools
 
