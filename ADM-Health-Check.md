@@ -10,7 +10,7 @@ There are a number of options to generate the Health Check reports:
 |---|---|---|
 |Github Codespace|Run Health Check in the cloud, directly from GitHub without the need to install any tools|Instructions [below](#github-codespace-option)|
 |Standalone Python app|Run a python-based application locally, need to install Python, PDS tools and supporting libraries, but no coding skills required|See [instructions on the Health Check application](#using-the-stand-alone-health-check-application)|
-|VSCode or other IDE|Run the notebooks from a developer environment. Allows for customizations but requires coding skills.|Instructions below [for the R versions](#running-the-r-reports-from-rstudio)|
+|VSCode or other IDE|Run the notebooks from a developer environment. Allows for customizations but requires coding skills.||
 |Batch runs|Run the reports in batch - especially convenient when you need to create many individual model reports, or when doing this regularly. Supporting example batch scripts are available, requires some (light) scripting skills and an environment with Python, PDS tools and supporting libraries.|[Creating Reports in Batch](Batch‐creating-Adaptive-Model-Reports)|
 
 # Github Codespace option
@@ -81,28 +81,3 @@ The stand-alone health check application makes it easy to create the ADM Health 
 1. The "Report Configuration" has a few advanced options but can generally be left empty
 
 1. Then Generate and Download the ADM Health Check report. The download button will appear when the generation is finished. The downloaded report will show in your default browser download locations.
-
-
-# Running the R reports from RStudio
-
-1. Install [Quarto](https://quarto.org) and [Pandoc](https://pandoc.org).
-2. Install R, R Studio and the pdstools package as per the ["Getting started" in the main page](https://github.com/pegasystems/pega-datascientist-tools/wiki#getting-started-with-the-r-library)
-3. Either check out ("clone") the [Pega Data Scientist Tools repository](https://github.com/pegasystems/pega-datascientist-tools) from git, or (if you are not comfortable with git), just download the [Model Overview notebook](https://github.com/pegasystems/pega-datascientist-tools/blob/master/examples/datamart/healthcheck.Rmd).
-4. From Pega, export the ADM datamart data (model data and optionally predictor data) as described in [How to export the ADM datamart data](How-to-export-and-use-the-ADM-Datamart).
-5. Open the notebook "examples/datamart/healthcheck.Rmd" in R Studio and select "Knit with Parameters" from the Knit drop-down. 
-6. Enter the full path to your ADM datamart downloads in the fields for *modelfile* and *predictordatafile*. If you do not have predictor data, make that field blank. 
-7. Press the "Knit" button
-
-When finished (it takes a few minutes), the report should open in a browser window. It will also be saved automatically in your working folder. This stand-alone HTML (or PDF) file can then easily be distributed.
-
-| Knit option in R Studio | Knit dialog for the Health Check notebook |
-| :---: | :---: |
-| <img src="/pegasystems/pega-datascientist-tools/blob/master/images/R-studio-healthcheck-knit-with-params.png"> | <img src="/pegasystems/pega-datascientist-tools/blob/master/images/R-studio-healthcheck-knit-dialog.png"> |
-
-Follow similar steps to manually create individual model reports. Select "Knit with parameters" and fill in the paths to the ADM datamart download and the ID of the model you want to report on. The ID can be found in the side panel from the Prediction Studio UI, or by loading the model data in R or Python and inspecting it there. The title and description are used in the generated file for informational purposes only.
-
-| Knit option in R Studio | Knit dialog for the stand alone Adaptive Model Report notebook |
-| :---: | :---: |
-| <img src="/pegasystems/pega-datascientist-tools/blob/master/images/R-studio-modelreport-knit-with-params.png"> | <img src="/pegasystems/pega-datascientist-tools/blob/master/images/R-studio-modelreport-knit-dialog.png"> |
-
-
