@@ -37,7 +37,8 @@ popd
 1. Create an article somewhere in the top-level `examples` folder. These articles should be jupyter notebook files, and **should be empty, not pre-run**
 2. Edit the `cp` command in `python/docs/Makefile` where the articles are copied to a temporary to include your article
 3. Update `python/docs/source/index.rst` and add your entry to the included notebooks. Since they will be moved to the `articles` folder, simply enter the **name of the notebook file, without extension**. 
-- For example, if we added an article called `Example.ipynb` in the `examples/helloworld` folder, we would add `../../examples/helloworld/Example.ipynb` to the cp line in the Makefile (right before `source/articles`, of course), and add `articles/Example` to the `python/docs/source/index.rst` file. To test that it works, we recommend building the docs locally before creating a pull request.
+
+For example, if we added an article called `Example.ipynb` in the `examples/helloworld` folder, we would add `../../examples/helloworld/Example.ipynb` to the cp line in the Makefile (right before `source/articles`, of course), and add `articles/Example` to the `python/docs/source/index.rst` file. To test that it works, we recommend building the docs (`make html`) locally before creating a pull request.
 
 ## Releases
 
