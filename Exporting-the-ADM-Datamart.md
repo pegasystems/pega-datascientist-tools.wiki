@@ -2,7 +2,7 @@ This article describes how to export the model datamart for the purposes of anal
 
 The model datamart consists of two tables for ADM and another seven that support Predictive Models and Predictions. We focus on the ADM tables here as they contain detailed information not available in Prediction Studio. The data in the Predictive Models and Predictions tables surfaces directly in Prediction Studio, so off-line analysis of that is a less common use case.
 
-The tables are described here [in the Pega documentation](https://docs.pega.com/decision-management-reference-materials/database-tables-monitoring-models).
+The tables are described here [in the Pega documentation](https://docs.pega.com/bundle/platform-25/page/platform/decision-management/database-tables-monitoring-models.html).
 
 There are three options to retrieve the data. We list them here in order of preference:
 
